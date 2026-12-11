@@ -1,33 +1,20 @@
+<!-- ky-reader:start -->
+<p align="center"><img src="assets/ky/mark.svg" alt="" width="54"/></p>
+<a name="adhd-play-therapy-project"></a>
+<h1 align="center" id="project-title">ADHD Play Therapy Project</h1>
+<p align="center">유사 사례에 기반해 놀이 콘텐츠를 추천하는 방법을 제안합니다.</p>
+<p align="center"><a href="README.md">한국어</a> &nbsp; · &nbsp; <a href="en/README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=ADHD-Play-Therapy-Project"><strong>웹에서 보기 ↗</strong></a></p>
+<p align="center"><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
+<p align="center"><img src="assets/ky/rule.svg" alt="" width="560"/></p>
+<!-- ky-reader:end -->
+
 <a name="adhd-청소년-디지털-놀이치료-추천"></a>
 <a name="adhd-청소년을-위한-디지털-놀이치료-추천"></a>
 <a name="digital-play-therapy-algorithm-for-adhd-adolescent-patients"></a>
 
 <a id="️-adhd-play-therapy-project"></a>
 
-<!-- readme-header32:start -->
-<a name="adhd-play-therapy-project"></a>
-<p align="center"><img src="assets/readme/icon.svg" alt="" width="72" height="72" /></p>
-<h1 align="center" id="project-title">ADHD Play Therapy Project</h1>
-<p align="center">추천 설계 연구</p>
-<p align="center">
-  <a href="README.md"><img src="assets/readme/language-ko-active.svg" alt="한국어 · 현재 언어" width="126" height="32" /></a>
-  <a href="en/README.md"><img src="assets/readme/language-en-link.svg" alt="English" width="126" height="32" /></a>
-</p>
-<p align="center">
-  <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="assets/readme/level-1.svg" alt="LEVEL 1 - Beginner" width="92" height="32" /></a>
-  <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="assets/readme/level-2.svg" alt="LEVEL 2 - Explorer" width="92" height="32" /></a>
-  <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="assets/readme/level-3.svg" alt="LEVEL 3 - Practitioner" width="92" height="32" /></a>
-  <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="assets/readme/level-4.svg" alt="LEVEL 4 - Advanced" width="92" height="32" /></a>
-  <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="assets/readme/level-5.svg" alt="LEVEL 5 - Expert" width="92" height="32" /></a>
-</p>
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/flow-ko-dark-mobile.svg" />
-  <source media="(max-width: 600px)" srcset="assets/readme/flow-ko-light-mobile.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/flow-ko-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/readme/flow-ko-light.svg" />
-  <img src="assets/readme/flow-ko-light.svg" alt="사례 정보: 나이·게임·성과를 사례로 정리 → CBR 유사사례 검색: 유사사례를 찾는 추천 알고리즘 설계 → 콘텐츠 추천 설계: 개인별 놀이치료 추천 절차" width="100%" />
-</picture>
-<!-- readme-header32:end -->
+
 
 
 유사사례를 바탕으로 디지털 놀이치료 콘텐츠를 추천하는 방법을 제안한 연구입니다.

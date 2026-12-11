@@ -1,34 +1,20 @@
+<!-- ky-reader:start -->
+<p align="center"><img src="../assets/ky/mark.svg" alt="" width="54"/></p>
+<a name="adhd-play-therapy-project"></a>
+<h1 align="center" id="project-title">ADHD Play Therapy Project</h1>
+<p align="center">Study a case-based method for recommending digital play activities.</p>
+<p align="center"><a href="../README.md">한국어</a> &nbsp; · &nbsp; <a href="README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=ADHD-Play-Therapy-Project"><strong>Open explorer ↗</strong></a></p>
+<p align="center"><a href="docs/levels/level1.md"><img src="../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/levels/level2.md"><img src="../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/levels/level3.md"><img src="../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/levels/level4.md"><img src="../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/levels/level5.md"><img src="../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
+<p align="center"><img src="../assets/ky/rule.svg" alt="" width="560"/></p>
+<!-- ky-reader:end -->
+
 <a name="adhd-청소년-디지털-놀이치료-추천"></a>
 <a name="adhd-청소년을-위한-디지털-놀이치료-추천"></a>
 <a name="digital-play-therapy-algorithm-for-adhd-adolescent-patients"></a>
 
 <a id="️-adhd-play-therapy-project"></a>
 
-<!-- readme-header32:start -->
-<a name="adhd-play-therapy-project"></a>
-<p align="center"><img src="../assets/readme/icon.svg" alt="" width="72" height="72" /></p>
-<h1 align="center" id="project-title">ADHD Play Therapy Project</h1>
-<p align="center">Recommendation design study</p>
-<p align="center">
-  <a href="../README.md"><img src="../assets/readme/language-ko-link.svg" alt="한국어" width="126" height="32" /></a>
-  <a href="README.md"><img src="../assets/readme/language-en-active.svg" alt="English · current language" width="126" height="32" /></a>
-</p>
-<p align="center">
-  <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="../assets/readme/level-1.svg" alt="LEVEL 1 - Beginner (Korean source)" width="92" height="32" /></a>
-  <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="../assets/readme/level-2.svg" alt="LEVEL 2 - Explorer (Korean source)" width="92" height="32" /></a>
-  <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="../assets/readme/level-3.svg" alt="LEVEL 3 - Practitioner (Korean source)" width="92" height="32" /></a>
-  <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="../assets/readme/level-4.svg" alt="LEVEL 4 - Advanced (Korean source)" width="92" height="32" /></a>
-  <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="../assets/readme/level-5.svg" alt="LEVEL 5 - Expert (Korean source)" width="92" height="32" /></a>
-</p>
-<p align="center"><small>LEVEL links open the Korean source at the same reading level.</small></p>
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/flow-en-dark-mobile.svg" />
-  <source media="(max-width: 600px)" srcset="../assets/readme/flow-en-light-mobile.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/flow-en-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/readme/flow-en-light.svg" />
-  <img src="../assets/readme/flow-en-light.svg" alt="Case records: Age, games and outcomes as case records → CBR retrieval: Design a similar-case recommender → Recommendation design: Personalized play-therapy procedure" width="100%" />
-</picture>
-<!-- readme-header32:end -->
+
 
 
 This study proposes a method for recommending digital play therapy content using similar past cases.
