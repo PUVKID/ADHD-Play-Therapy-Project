@@ -1,10 +1,12 @@
 <!-- ky-reader:start -->
 <a name="adhd-play-therapy-project"></a>
-<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/ky/mark-static.svg"><img src="../assets/ky/mark.svg" width="34" alt="" /></picture></p>
-<h1 id="project-title">ADHD Play Therapy Project</h1>
+<p><a href="https://puvkid.github.io/PUVKID/?lang=en#project=ADHD-Play-Therapy-Project"><img alt="PUVKID" src="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/logo.svg" width="38" /></a></p>
+<h1 id="project-title">Case-Based ADHD Play Therapy</h1>
 <p>Study a case-based method for recommending digital play activities.</p>
-<p><a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=ADHD-Play-Therapy-Project">Open explorer ↗</a></p>
-<p><a href="docs/levels/level1.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/levels/level2.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/levels/level3.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/levels/level4.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/levels/level5.md">LEVEL 5 · Expert</a></p>
+<p><a href="https://puvkid.github.io/PUVKID/?lang=en#project=ADHD-Play-Therapy-Project">Open portfolio ↗</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=ADHD-Play-Therapy-Project&amp;view=rounds">Revisions</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=ADHD-Play-Therapy-Project&amp;view=docs">Documents</a> &nbsp;·&nbsp; <a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/ADHD-Play-Therapy-Project-dark.svg" /><img alt="Recorded play cases → Compare traits and responses → Find similar cases → Recommend play activities" src="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/ADHD-Play-Therapy-Project-light.svg" width="540" /></picture></p>
+<p>Recorded play cases → Compare traits and responses → Find similar cases → Recommend play activities</p>
+<p><strong>Reading level</strong> &nbsp; <a href="docs/levels/level1.md">1 Beginner</a> &nbsp;·&nbsp; <a href="docs/levels/level2.md">2 Explorer</a> &nbsp;·&nbsp; <a href="docs/levels/level3.md">3 Practitioner</a> &nbsp;·&nbsp; <a href="docs/levels/level4.md">4 Advanced</a> &nbsp;·&nbsp; <a href="docs/levels/level5.md">5 Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="adhd-청소년-디지털-놀이치료-추천"></a>
