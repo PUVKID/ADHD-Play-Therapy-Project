@@ -6,6 +6,11 @@
 
 # ADHD Play Therapy · Level 5 — Expert
 
-Distinguish retrieval relevance from therapeutic outcomes. Clinical effectiveness requires separate evidence.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**Distinguish retrieval relevance from therapeutic outcomes.**
+
+Clinical effectiveness requires separate evidence.
 
 [Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)

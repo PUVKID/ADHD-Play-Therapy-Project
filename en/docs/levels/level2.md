@@ -6,6 +6,11 @@
 
 # ADHD Play Therapy · Level 2 — Explorer
 
-A case description acts as the query. Similar cases provide a basis for selecting relevant content.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**A case description acts as the query.**
+
+Similar cases provide a basis for selecting relevant content.
 
 [Full project guide](../../README.md) · [Korean level 2](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)

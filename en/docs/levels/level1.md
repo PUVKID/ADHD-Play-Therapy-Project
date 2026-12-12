@@ -6,6 +6,14 @@
 
 # ADHD Play Therapy · Level 1 — Beginner
 
-The paper explores how similar cases could guide the choice of digital play activities.
+<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
+
+
+**The paper explores how similar cases could guide the choice of digital play activities.**
+
+<div align="center">
 
 [Full project guide](../../README.md) · [Korean level 1](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)
+
+</div>
+
