@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="final-paper.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=ADHD-Play-Therapy-Project&amp;view=doc&amp;file=docs%2Fversions%2Ffinal-paper.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="final-paper.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=ADHD-Play-Therapy-Project&amp;view=doc&amp;file=docs%2Fversions%2Ffinal-paper.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <a id="️-최종-원고--사례로-찾는-디지털-놀이치료"></a>
@@ -22,8 +21,6 @@
 <summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 1 - Beginner
 
@@ -52,7 +49,6 @@
 | <a id="layout18-table-1-row-3"></a> 게임 메타데이터 | 메타데이터는 게임 종류와 같은 게임을 설명하는 부가정보입니다.과거 사례와 함께 CBR 추천 모델에 들어가 개인별 후보 선택의 근거가 되는 구조입니다. |
 | <a id="layout18-table-1-row-4"></a> 사례 기반 추론 CBR | 과거의 비슷한 사례를 찾아 새 추천에 참고하는 접근입니다.원고 순서는 사례 수집→유사성 평가→사례 검색→추천 적용→결과 평가입니다. |
 
-
 <a id="semantic-evaluation-level-1"></a>
 
 ### LEVEL 1 · 추천 후 평가와 아직 제시되지 않은 성과
@@ -65,7 +61,6 @@
 | <a id="layout18-table-2-row-2"></a> ADHD·대조군 사례 수집 제안 | 환자와 정상 대조군의 특성·게임 반응을 수집하는 절차를 제안합니다.실제 참여자 수·수집 표본·사례 데이터는 제공하지 않습니다. |
 | <a id="layout18-table-2-row-3"></a> 추천 이후의 평가 | 이용 반응과 인지 성과를 관찰해 다음 추천에 반영하는 설계입니다.치료 전후 비교·대조군 실험·통계검정을 수행한 효과 검증은 후속 과제입니다. |
 | <a id="layout18-table-2-row-4"></a> 구현·결과 부재 | 정량 성능표·구체 유사도 수식·학습 데이터·실행 가능한 추천 서비스는 원고에 없습니다.임의의 계산식이나 임상 수치를 새로 만들어 보완하지 않습니다. |
-
 
 <a id="semantic-paper-level-1"></a>
 
@@ -80,7 +75,6 @@
 | <a id="layout18-table-3-row-1"></a> 발표와 전체 분량 | 2024 한국정보기술학회 추계 종합 학술 대회 논문집 1727 –1729의 3쪽 원고입니다.<br>학회 영문 명은 Korean Institute of Information Technology이며 보관 폴더 연도와 발표 연도는 다를 수 있습니다. |
 | <a id="layout18-table-3-row-2"></a> 읽는 순서 | PDF 뷰어로 서론의 질문 →2쪽 시스템 그림 →알고리즘 순서 →결론의 한계/후속 연구를 확인합니다.<br>정량 결과 표는 없습니다. |
 | <a id="layout18-table-3-row-3"></a> 공개 자료의 역할 | 중심 자료는 최종 논문 PDF와 원고 그림입니다.<br>실제 게임 실행 파일·환자 기록·게임 로그·추천 서비스 설치 패키지는 포함하지 않습니다.<br>자료 차수는 단일 최종 원고로 안내합니다. |
-
 
 <!-- semantic-revision17:level-1:end -->
 
@@ -144,15 +138,12 @@ PDF 뷰어로 전체 원고를 열고 서론, 시스템 그림, 결론 순으로
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -170,7 +161,7 @@ PDF 뷰어로 전체 원고를 열고 서론, 시스템 그림, 결론 순으로
 
 ### LEVEL 2 · MMSE·개인 특성·게임 정보가 연결되는 방식
 
-**개인 특성과 검사 정보는 어떤 후보를 만들지, 게임 메타데이터와 과거 반응은 어떤 사례가 닮았는지를 살피는 쪽에 연결됩니다.**
+개인 특성과 검사 정보는 어떤 후보를 만들지, 게임 메타데이터와 과거 반응은 어떤 사례가 닮았는지를 살피는 쪽에 연결됩니다.
 
 CBR은 이 관계를 재사용하는 설계입니다. 추천 뒤 평가가 새 사례로 돌아가는 흐름까지 함께 봐야합니다.
 
@@ -180,7 +171,6 @@ CBR은 이 관계를 재사용하는 설계입니다. 추천 뒤 평가가 새 �
 | <a id="layout18-table-4-row-2"></a> MMSE 검사 결과와 후보 생성 | 원고 2쪽 시스템 그림은 MMSE라는 검사 결과 정보와 개인 특성을 게임 후보 생성에 연결합니다.<br>검사 점수만으로 ADHD 진단이나 치료 결정을 내리는 구현을 제공하지 않습니다. |
 | <a id="layout18-table-4-row-3"></a> 게임 메타데이터 | 메타데이터는 게임 종류와 같은 게임을 설명하는 부가정보입니다.과거 사례와 함께 CBR 추천 모델에 들어가 개인별 후보 선택의 근거가 되는 구조입니다. |
 | <a id="layout18-table-4-row-4"></a> 사례 기반 추론 CBR | 과거의 비슷한 사례를 찾아 새 추천에 참고하는 접근입니다.원고 순서는 사례 수집→유사성 평가→사례 검색→추천 적용→결과 평가입니다. |
-
 
 <a id="semantic-evaluation-level-2"></a>
 
@@ -195,7 +185,6 @@ CBR은 이 관계를 재사용하는 설계입니다. 추천 뒤 평가가 새 �
 | <a id="layout18-table-5-row-3"></a> 추천 이후의 평가 | 이용 반응과 인지 성과를 관찰해 다음 추천에 반영하는 설계입니다.치료 전후 비교·대조군 실험·통계검정을 수행한 효과 검증은 후속 과제입니다. |
 | <a id="layout18-table-5-row-4"></a> 구현·결과 부재 | 정량 성능표·구체 유사도 수식·학습 데이터·실행 가능한 추천 서비스는 원고에 없습니다.임의의 계산식이나 임상 수치를 새로 만들어 보완하지 않습니다. |
 
-
 <a id="semantic-paper-level-2"></a>
 
 ### LEVEL 2 · 전체 원고를 확인하는 순서와 자료 범위
@@ -209,7 +198,6 @@ CBR은 이 관계를 재사용하는 설계입니다. 추천 뒤 평가가 새 �
 | <a id="layout18-table-6-row-1"></a> 발표와 전체 분량 | 2024 한국정보기술학회 추계 종합 학술 대회 논문집 1727 –1729의 3쪽 원고입니다.<br>학회 영문 명은 Korean Institute of Information Technology이며 보관 폴더 연도와 발표 연도는 다를 수 있습니다. |
 | <a id="layout18-table-6-row-2"></a> 읽는 순서 | PDF 뷰어로 서론의 질문 →2쪽 시스템 그림 →알고리즘 순서 →결론의 한계/후속 연구를 확인합니다.<br>정량 결과 표는 없습니다. |
 | <a id="layout18-table-6-row-3"></a> 공개 자료의 역할 | 중심 자료는 최종 논문 PDF와 원고 그림입니다.<br>실제 게임 실행 파일·환자 기록·게임 로그·추천 서비스 설치 패키지는 포함하지 않습니다.<br>자료 차수는 단일 최종 원고로 안내합니다. |
-
 
 <!-- semantic-revision17:level-2:end -->
 
@@ -267,15 +255,12 @@ CBR은 이 관계를 재사용하는 설계입니다. 추천 뒤 평가가 새 �
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -293,7 +278,7 @@ CBR은 이 관계를 재사용하는 설계입니다. 추천 뒤 평가가 새 �
 
 ### LEVEL 3 · MMSE·개인 특성·게임 정보가 연결되는 방식
 
-**전체 3쪽 PDF를 열고 2쪽의 입력 항목·유사성 평가·검색·추천·후속 평가를 차례로 대응시키세요.**
+전체 3쪽 PDF를 열고 2쪽의 입력 항목·유사성 평가·검색·추천·후속 평가를 차례로 대응시키세요.
 
 어떤 데이터를 요구하는 설계인지 기록할 수 있지만 공개 환자 자료나 실행 서비스가 없으므로 새 사용자 추천을 직접 재현했다고 보고할 수 없습니다.
 
@@ -303,7 +288,6 @@ CBR은 이 관계를 재사용하는 설계입니다. 추천 뒤 평가가 새 �
 | <a id="layout18-table-7-row-2"></a> MMSE 검사 결과와 후보 생성 | 원고 2쪽 시스템 그림은 MMSE라는 검사 결과 정보와 개인 특성을 게임 후보 생성에 연결합니다.<br>검사 점수만으로 ADHD 진단이나 치료 결정을 내리는 구현을 제공하지 않습니다. |
 | <a id="layout18-table-7-row-3"></a> 게임 메타데이터 | 메타데이터는 게임 종류와 같은 게임을 설명하는 부가정보입니다.과거 사례와 함께 CBR 추천 모델에 들어가 개인별 후보 선택의 근거가 되는 구조입니다. |
 | <a id="layout18-table-7-row-4"></a> 사례 기반 추론 CBR | 과거의 비슷한 사례를 찾아 새 추천에 참고하는 접근입니다.원고 순서는 사례 수집→유사성 평가→사례 검색→추천 적용→결과 평가입니다. |
-
 
 <a id="semantic-evaluation-level-3"></a>
 
@@ -318,7 +302,6 @@ CBR은 이 관계를 재사용하는 설계입니다. 추천 뒤 평가가 새 �
 | <a id="layout18-table-8-row-3"></a> 추천 이후의 평가 | 이용 반응과 인지 성과를 관찰해 다음 추천에 반영하는 설계입니다.치료 전후 비교·대조군 실험·통계검정을 수행한 효과 검증은 후속 과제입니다. |
 | <a id="layout18-table-8-row-4"></a> 구현·결과 부재 | 정량 성능표·구체 유사도 수식·학습 데이터·실행 가능한 추천 서비스는 원고에 없습니다.임의의 계산식이나 임상 수치를 새로 만들어 보완하지 않습니다. |
 
-
 <a id="semantic-paper-level-3"></a>
 
 ### LEVEL 3 · 전체 원고를 확인하는 순서와 자료 범위
@@ -330,7 +313,6 @@ CBR은 이 관계를 재사용하는 설계입니다. 추천 뒤 평가가 새 �
 | <a id="layout18-table-9-row-1"></a> 발표와 전체 분량 | 2024 한국정보기술학회 추계 종합 학술 대회 논문집 1727 –1729의 3쪽 원고입니다.<br>학회 영문 명은 Korean Institute of Information Technology이며 보관 폴더 연도와 발표 연도는 다를 수 있습니다. |
 | <a id="layout18-table-9-row-2"></a> 읽는 순서 | PDF 뷰어로 서론의 질문 →2쪽 시스템 그림 →알고리즘 순서 →결론의 한계/후속 연구를 확인합니다.<br>정량 결과 표는 없습니다. |
 | <a id="layout18-table-9-row-3"></a> 공개 자료의 역할 | 중심 자료는 최종 논문 PDF와 원고 그림입니다.<br>실제 게임 실행 파일·환자 기록·게임 로그·추천 서비스 설치 패키지는 포함하지 않습니다.<br>자료 차수는 단일 최종 원고로 안내합니다. |
-
 
 <!-- semantic-revision17:level-3:end -->
 
@@ -390,15 +372,12 @@ CBR은 이 관계를 재사용하는 설계입니다. 추천 뒤 평가가 새 �
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -416,7 +395,7 @@ CBR은 이 관계를 재사용하는 설계입니다. 추천 뒤 평가가 새 �
 
 ### LEVEL 4 · MMSE·개인 특성·게임 정보가 연결되는 방식
 
-**사례 표현, 유사성 평가, 검색, 추천 적용, 성과 평가가 설계상 다른 단계입니다.**
+사례 표현, 유사성 평가, 검색, 추천 적용, 성과 평가가 설계상 다른 단계입니다.
 
 MMSE와 게임 정보의 연결은 입력 구조를 설명하지만 특징 가중치·거리 함수·검색 구현을 확정하지 않습니다. 메타데이터 존재만으로 개인화 품질이 검증된 것은 아닙니다.
 
@@ -426,7 +405,6 @@ MMSE와 게임 정보의 연결은 입력 구조를 설명하지만 특징 가�
 | <a id="layout18-table-10-row-2"></a> MMSE 검사 결과와 후보 생성 | 원고 2쪽 시스템 그림은 MMSE라는 검사 결과 정보와 개인 특성을 게임 후보 생성에 연결합니다.<br>검사 점수만으로 ADHD 진단이나 치료 결정을 내리는 구현을 제공하지 않습니다. |
 | <a id="layout18-table-10-row-3"></a> 게임 메타데이터 | 메타데이터는 게임 종류와 같은 게임을 설명하는 부가정보입니다.과거 사례와 함께 CBR 추천 모델에 들어가 개인별 후보 선택의 근거가 되는 구조입니다. |
 | <a id="layout18-table-10-row-4"></a> 사례 기반 추론 CBR | 과거의 비슷한 사례를 찾아 새 추천에 참고하는 접근입니다.원고 순서는 사례 수집→유사성 평가→사례 검색→추천 적용→결과 평가입니다. |
-
 
 <a id="semantic-evaluation-level-4"></a>
 
@@ -441,7 +419,6 @@ MMSE와 게임 정보의 연결은 입력 구조를 설명하지만 특징 가�
 | <a id="layout18-table-11-row-3"></a> 추천 이후의 평가 | 이용 반응과 인지 성과를 관찰해 다음 추천에 반영하는 설계입니다.치료 전후 비교·대조군 실험·통계검정을 수행한 효과 검증은 후속 과제입니다. |
 | <a id="layout18-table-11-row-4"></a> 구현·결과 부재 | 정량 성능표·구체 유사도 수식·학습 데이터·실행 가능한 추천 서비스는 원고에 없습니다.임의의 계산식이나 임상 수치를 새로 만들어 보완하지 않습니다. |
 
-
 <a id="semantic-paper-level-4"></a>
 
 ### LEVEL 4 · 전체 원고를 확인하는 순서와 자료 범위
@@ -453,7 +430,6 @@ MMSE와 게임 정보의 연결은 입력 구조를 설명하지만 특징 가�
 | <a id="layout18-table-12-row-1"></a> 발표와 전체 분량 | 2024 한국정보기술학회 추계 종합 학술 대회 논문집 1727 –1729의 3쪽 원고입니다.<br>학회 영문 명은 Korean Institute of Information Technology이며 보관 폴더 연도와 발표 연도는 다를 수 있습니다. |
 | <a id="layout18-table-12-row-2"></a> 읽는 순서 | PDF 뷰어로 서론의 질문 →2쪽 시스템 그림 →알고리즘 순서 →결론의 한계/후속 연구를 확인합니다.<br>정량 결과 표는 없습니다. |
 | <a id="layout18-table-12-row-3"></a> 공개 자료의 역할 | 중심 자료는 최종 논문 PDF와 원고 그림입니다.<br>실제 게임 실행 파일·환자 기록·게임 로그·추천 서비스 설치 패키지는 포함하지 않습니다.<br>자료 차수는 단일 최종 원고로 안내합니다. |
-
 
 <!-- semantic-revision17:level-4:end -->
 
@@ -511,15 +487,12 @@ MMSE와 게임 정보의 연결은 입력 구조를 설명하지만 특징 가�
 
 [표·코드·실행 설정·파일 전체 비교를 포함한 공통 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
 
 <a id="reading-level-5"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 5 - Expert
 
@@ -538,7 +511,6 @@ MMSE와 게임 정보의 연결은 입력 구조를 설명하지만 특징 가�
 | <a id="layout18-table-13-row-3"></a> 게임 메타데이터 | 메타데이터는 게임 종류와 같은 게임을 설명하는 부가정보입니다.과거 사례와 함께 CBR 추천 모델에 들어가 개인별 후보 선택의 근거가 되는 구조입니다. |
 | <a id="layout18-table-13-row-4"></a> 사례 기반 추론 CBR | 과거의 비슷한 사례를 찾아 새 추천에 참고하는 접근입니다.원고 순서는 사례 수집→유사성 평가→사례 검색→추천 적용→결과 평가입니다. |
 
-
 <a id="semantic-evaluation-level-5"></a>
 
 ### LEVEL 5 · 추천 후 평가와 아직 제시되지 않은 성과
@@ -551,7 +523,6 @@ MMSE와 게임 정보의 연결은 입력 구조를 설명하지만 특징 가�
 | <a id="layout18-table-14-row-2"></a> ADHD·대조군 사례 수집 제안 | 환자와 정상 대조군의 특성·게임 반응을 수집하는 절차를 제안합니다.실제 참여자 수·수집 표본·사례 데이터는 제공하지 않습니다. |
 | <a id="layout18-table-14-row-3"></a> 추천 이후의 평가 | 이용 반응과 인지 성과를 관찰해 다음 추천에 반영하는 설계입니다.치료 전후 비교·대조군 실험·통계검정을 수행한 효과 검증은 후속 과제입니다. |
 | <a id="layout18-table-14-row-4"></a> 구현·결과 부재 | 정량 성능표·구체 유사도 수식·학습 데이터·실행 가능한 추천 서비스는 원고에 없습니다.임의의 계산식이나 임상 수치를 새로 만들어 보완하지 않습니다. |
-
 
 <a id="semantic-paper-level-5"></a>
 
@@ -566,7 +537,6 @@ MMSE와 게임 정보의 연결은 입력 구조를 설명하지만 특징 가�
 | <a id="layout18-table-15-row-1"></a> 발표와 전체 분량 | 2024 한국정보기술학회 추계 종합 학술 대회 논문집 1727 –1729의 3쪽 원고입니다.<br>학회 영문 명은 Korean Institute of Information Technology이며 보관 폴더 연도와 발표 연도는 다를 수 있습니다. |
 | <a id="layout18-table-15-row-2"></a> 읽는 순서 | PDF 뷰어로 서론의 질문 →2쪽 시스템 그림 →알고리즘 순서 →결론의 한계/후속 연구를 확인합니다.<br>정량 결과 표는 없습니다. |
 | <a id="layout18-table-15-row-3"></a> 공개 자료의 역할 | 중심 자료는 최종 논문 PDF와 원고 그림입니다.<br>실제 게임 실행 파일·환자 기록·게임 로그·추천 서비스 설치 패키지는 포함하지 않습니다.<br>자료 차수는 단일 최종 원고로 안내합니다. |
-
 
 <!-- semantic-revision17:level-5:end -->
 
@@ -585,8 +555,6 @@ MMSE와 게임 정보의 연결은 입력 구조를 설명하지만 특징 가�
 
 <a id="-이-단계에서-하는-일"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 연구 목적
 
 **이 원고의 중심은 사례 수집→유사사례 검색→추천 적용→반응 평가의 연결입니다.**
@@ -598,8 +566,6 @@ MMSE와 게임 정보의 연결은 입력 구조를 설명하지만 특징 가�
 <a name="features"></a>
 
 <a id="-주요-기능과-처리-방식"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 방법과 구현
 
@@ -614,8 +580,6 @@ MMSE와 게임 정보의 연결은 입력 구조를 설명하지만 특징 가�
 
 <a id="-입력--처리--출력"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 입력·처리·출력
 
 | 입력 | 처리 | 출력 |
@@ -628,8 +592,6 @@ MMSE와 게임 정보의 연결은 입력 구조를 설명하지만 특징 가�
 
 <a id="-파일과-핵심-처리"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 파일별 역할
 
 | 파일 | 이용 방법 |
@@ -639,8 +601,6 @@ MMSE와 게임 정보의 연결은 입력 구조를 설명하지만 특징 가�
 <a name="setup"></a>
 
 <a id="️-환경과-설정"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 실행 환경과 설정
 
@@ -655,8 +615,6 @@ MMSE와 게임 정보의 연결은 입력 구조를 설명하지만 특징 가�
 
 <a id="-읽고-활용하는-순서"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 원고 읽기
 
 1.
@@ -669,8 +627,6 @@ PDF의 서론에서 ADHD 청소년을 위한 추천의 필요성과 기존 게�
 <a name="results"></a>
 
 <a id="-결과를-읽는-방법"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 결과와 해석
 
@@ -686,8 +642,6 @@ PDF의 서론에서 ADHD 청소년을 위한 추천의 필요성과 기존 게�
 
 <a id="️-알려진-제약과-확인-지점"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 제약과 확인 사항
 
 | 상황 | 확인할 내용 |
@@ -699,8 +653,6 @@ PDF의 서론에서 ADHD 청소년을 위한 추천의 필요성과 기존 게�
 <a name="changes"></a>
 
 <a id="-이전-단계와의-변화"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 직전 단계와 비교
 
@@ -715,4 +667,3 @@ PDF의 서론에서 ADHD 청소년을 위한 추천의 필요성과 기존 게�
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [자료 폴더](../../%EB%85%BC%EB%AC%B8)
 
 </details>
-

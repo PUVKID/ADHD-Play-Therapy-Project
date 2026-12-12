@@ -1,11 +1,10 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="../assets/ky/mark.svg" alt="" width="54"/></p>
 <a name="adhd-play-therapy-project"></a>
-<h1 align="center" id="project-title">ADHD Play Therapy Project</h1>
-<p align="center">Study a case-based method for recommending digital play activities.</p>
-<p align="center"><a href="../README.md">한국어</a> &nbsp; · &nbsp; <a href="README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=ADHD-Play-Therapy-Project"><strong>Open explorer ↗</strong></a></p>
-<p align="center"><a href="docs/levels/level1.md"><img src="../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/levels/level2.md"><img src="../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/levels/level3.md"><img src="../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/levels/level4.md"><img src="../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/levels/level5.md"><img src="../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/ky/mark-static.svg"><img src="../assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">ADHD Play Therapy Project</h1>
+<p>Study a case-based method for recommending digital play activities.</p>
+<p><a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=ADHD-Play-Therapy-Project">Open explorer ↗</a></p>
+<p><a href="docs/levels/level1.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/levels/level2.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/levels/level3.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/levels/level4.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/levels/level5.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="adhd-청소년-디지털-놀이치료-추천"></a>
@@ -13,9 +12,6 @@
 <a name="digital-play-therapy-algorithm-for-adhd-adolescent-patients"></a>
 
 <a id="️-adhd-play-therapy-project"></a>
-
-
-
 
 This study proposes a method for recommending digital play therapy content using similar past cases.
 
@@ -48,8 +44,6 @@ Digital Play Therapy Algorithm for ADHD Adolescent Patients
 
 <a id="-연구-핵심"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Research overview
 
 This paper presents the design of a CBR-based digital play therapy recommender.
@@ -63,14 +57,11 @@ It does not include quantitative results tables or participant and statistical t
 
 <a name="preview"></a>
 
-
 [Read the published paper](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12025366)
 
 <a name="input-processing-output"></a>
 
 <a id="-입력처리출력"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Input, processing, and output
 
@@ -85,8 +76,6 @@ It does not include quantitative results tables or participant and statistical t
 
 <a id="-논문과-최신-자료"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Paper and current materials
 
 | Material | Original source |
@@ -97,18 +86,13 @@ It does not include quantitative results tables or participant and statistical t
 
 <a id="️-차수별-프로젝트-안내"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## All revisions
 
 | Revision or stage | Main content | Materials and comparison with the previous version |
 | :--- | :--- | :--- |
 | <a id="layout18-table-4-row-1"></a> [Final paper (Korean source)](../docs/versions/final-paper.md) | A design study that stores adolescents' characteristics and game responses as cases, then uses similar cases to recommend digital play therapy games. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison (Korean source)](../docs/VERSIONS.md) |
 
-
 <a id="-프로젝트-소개"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Research method
 
@@ -135,8 +119,6 @@ E --> F[Design response and outcome evaluation]
 <a name="structure"></a>
 <a id="-저장소-구성"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Repository structure
 
 ```text
@@ -151,11 +133,9 @@ E --> F[Design response and outcome evaluation]
 
 <a id="-사례-기반-추천의-구성"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Structure of case-based recommendations
 
-**Page 2 explains the sequence of case collection → similarity evaluation → case retrieval → recommendation → result evaluation.**
+Page 2 explains the sequence of case collection → similarity evaluation → case retrieval → recommendation → result evaluation.
 
 The system diagram connects MMSE test results, game candidate generation, the CBR recommendation model, and game metadata.
 
@@ -163,8 +143,6 @@ The paper does not provide a specific similarity formula or an executable recomm
 
 <a name="quick-start"></a>
 <a id="-원고-읽기"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Reading the paper
 
@@ -179,11 +157,9 @@ The research paper describes the design and processing flow of a CBR-based recom
 <a name="data"></a>
 <a id="-자료-구성과-결과-해석"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Materials and interpretation
 
-**The study focuses on case fields and the recommendation procedure.**
+The study focuses on case fields and the recommendation procedure.
 
 Actual patient records and game usage logs are not included.
 
@@ -193,7 +169,7 @@ Actual patient records and game usage logs are not included.
 
 ### Reported results and limitations
 
-**The starting point is to find suitable games for individuals among games intended to train memory and attention.**
+The starting point is to find suitable games for individuals among games intended to train memory and attention.
 
 The paper proposes collecting characteristics and game responses from ADHD patients and a normal control group as cases, but it provides no collected sample or case dataset.
 
@@ -202,8 +178,6 @@ CBR-based personalization is intended to support cognitive improvement.
 This is a recommendation-system design study; validating treatment effects through pre/post assessment of clinical participants and controls, together with statistical tests, remains future work.
 
 <a id="-문제-해결"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Questions and checks
 
@@ -215,8 +189,6 @@ This is a recommendation-system design study; validating treatment effects throu
 
 <a id="️-자료-폴더와-차수별-변화"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Material folders and revision changes
 
 | Material | Folder | Description and comparison or structure |
@@ -225,11 +197,9 @@ This is a recommendation-system design study; validating treatment effects throu
 
 <a id="-현재-첨부-문서"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Current documents and change history
 
-**These are the current originals and their comparison with the previous public version.**
+These are the current originals and their comparison with the previous public version.
 
 Earlier papers, presentations, and code can be found in the all-revisions table.
 
@@ -242,8 +212,6 @@ Earlier papers, presentations, and code can be found in the all-revisions table.
 <a name="research-details"></a>
 
 <a id="-연구구현의-세부-흐름"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Methods and conditions by revision
 

@@ -1,11 +1,10 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="assets/ky/mark.svg" alt="" width="54"/></p>
 <a name="adhd-play-therapy-project"></a>
-<h1 align="center" id="project-title">ADHD Play Therapy Project</h1>
-<p align="center">유사 사례에 기반해 놀이 콘텐츠를 추천하는 방법을 제안합니다.</p>
-<p align="center"><a href="README.md">한국어</a> &nbsp; · &nbsp; <a href="en/README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=ADHD-Play-Therapy-Project"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ky/mark-static.svg"><img src="assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">ADHD Play Therapy Project</h1>
+<p>유사 사례에 기반해 놀이 콘텐츠를 추천하는 방법을 제안합니다.</p>
+<p><a href="README.md">한국어</a> &nbsp;·&nbsp; <a href="en/README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=ADHD-Play-Therapy-Project">웹에서 보기 ↗</a></p>
+<p><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="adhd-청소년-디지털-놀이치료-추천"></a>
@@ -13,9 +12,6 @@
 <a name="digital-play-therapy-algorithm-for-adhd-adolescent-patients"></a>
 
 <a id="️-adhd-play-therapy-project"></a>
-
-
-
 
 유사사례를 바탕으로 디지털 놀이치료 콘텐츠를 추천하는 방법을 제안한 연구입니다.
 
@@ -48,8 +44,6 @@ Digital Play Therapy Algorithm for ADHD Adolescent Patients
 
 <a id="-연구-핵심"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 연구 요약
 
 CBR 기반 디지털 놀이치료 추천의 설계 원고입니다.
@@ -63,14 +57,11 @@ CBR 기반 디지털 놀이치료 추천의 설계 원고입니다.
 
 <a name="preview"></a>
 
-
 [게재 논문 읽기](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12025366)
 
 <a name="input-processing-output"></a>
 
 <a id="-입력처리출력"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -85,8 +76,6 @@ CBR 기반 디지털 놀이치료 추천의 설계 원고입니다.
 
 <a id="-논문과-최신-자료"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 논문과 최신 자료
 
 | 자료 | 원문 파일 |
@@ -97,18 +86,13 @@ CBR 기반 디지털 놀이치료 추천의 설계 원고입니다.
 
 <a id="️-차수별-프로젝트-안내"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 전체 차수
 
 | 차수·단계 | 주요 내용 | 자료 · 직전 비교 |
 | :---: | :--- | :---: |
 | <a id="layout18-table-4-row-1"></a> [최종 원고](docs/versions/final-paper.md) | 청소년의 특성과 게임 반응을 사례로 보관하고, 비슷한 사례를 이용해 디지털 놀이치료 게임을 추천하는 설계 연구입니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/VERSIONS.md) |
 
-
 <a id="-프로젝트-소개"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 연구 방법
 
@@ -135,8 +119,6 @@ E --> F[반응과 성과 평가 설계]
 <a name="structure"></a>
 <a id="-저장소-구성"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 저장소 구성
 
 ```text
@@ -151,11 +133,9 @@ E --> F[반응과 성과 평가 설계]
 
 <a id="-사례-기반-추천의-구성"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 사례 기반 추천의 구성
 
-**원고 2쪽은 사례 수집 → 유사성 평가 → 사례 검색 → 추천 적용 → 결과 평가의 순서를 설명합니다.**
+원고 2쪽은 사례 수집 → 유사성 평가 → 사례 검색 → 추천 적용 → 결과 평가의 순서를 설명합니다.
 
 시스템 그림에는 MMSE 검사 결과, 게임 후보 생성, CBR 추천 모델과 게임 메타데이터가 연결되어 있습니다.
 
@@ -163,8 +143,6 @@ E --> F[반응과 성과 평가 설계]
 
 <a name="quick-start"></a>
 <a id="-원고-읽기"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 원고 읽기
 
@@ -179,8 +157,6 @@ CBR 기반 디지털 놀이치료 콘텐츠 추천의 설계와 처리 흐름을
 <a name="data"></a>
 <a id="-자료-구성과-결과-해석"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 자료 구성과 결과 해석
 
 **사례 항목과 추천 절차를 중심으로 연구를 구성했습니다.**
@@ -193,15 +169,13 @@ CBR 기반 디지털 놀이치료 콘텐츠 추천의 설계와 처리 흐름을
 
 ### 원고가 보고한 결과와 한계
 
-**기억력·집중력 훈련 게임 중 개인에게 맞는 후보를 찾는 것이 연구의 출발점입니다.**
+기억력·집중력 훈련 게임 중 개인에게 맞는 후보를 찾는 것이 연구의 출발점입니다.
 
 원고는 ADHD 환자와 정상 대조군의 특성·게임 반응을 사례로 수집하는 절차를 제안하지만, 실제 수집 표본이나 사례 데이터는 제공하지 않습니다.
 
 CBR 기반 개인화를 통해 인지 능력 향상을 돕는 것을 목표로 합니다. 이 연구는 추천 구조의 설계 단계이며, 임상 참여자·대조군의 전후 평가와 통계 검정을 통한 치료 효과 검증은 후속 과제입니다.
 
 <a id="-문제-해결"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 문제 해결
 
@@ -213,8 +187,6 @@ CBR 기반 개인화를 통해 인지 능력 향상을 돕는 것을 목표로 �
 
 <a id="️-자료-폴더와-차수별-변화"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 자료 폴더와 차수별 변화
 
 | 자료 | 자료 폴더 | 설명 · 비교·구성 |
@@ -222,8 +194,6 @@ CBR 기반 개인화를 통해 인지 능력 향상을 돕는 것을 목표로 �
 | **최종 원고** | [자료 폴더](%EB%85%BC%EB%AC%B8) | [내용](docs/versions/final-paper.md)<br>[비교·구성](docs/VERSIONS.md) |
 
 <a id="-현재-첨부-문서"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 최신 문서와 변경 이력
 
@@ -240,8 +210,6 @@ CBR 기반 개인화를 통해 인지 능력 향상을 돕는 것을 목표로 �
 <a name="research-details"></a>
 
 <a id="-연구구현의-세부-흐름"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 차수별 방법과 조건
 
