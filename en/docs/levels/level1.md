@@ -8,6 +8,12 @@
 
 # ADHD Play Therapy · Level 1 — Beginner
 
+## Understand what the paper proposes
+
+The conference paper describes a case-based recommendation design for digital play activities. Case-based reasoning means looking for relevant past examples and using them to suggest candidates for a new case.
+
+A suggested activity is the output of the proposed design. The paper does not provide quantitative evidence that the activities produce a therapeutic benefit.
+
 The paper explores how similar cases could guide the choice of digital play activities.
 
 <div align="center">

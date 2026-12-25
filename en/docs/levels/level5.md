@@ -8,6 +8,12 @@
 
 # ADHD Play Therapy · Level 5 — Expert
 
+## Keep design evidence and treatment evidence distinct
+
+The proceedings describe a proposed method. The public reading record does not include a controlled clinical comparison, statistical test results or an estimate of treatment effect. Similarity-based retrieval illustrates candidate selection, not a finding about the efficacy of a recommended activity.
+
+When citing this material, describe the recommendation design and its evaluation limits together.
+
 Distinguish retrieval relevance from therapeutic outcomes.
 
 Clinical effectiveness requires separate evidence.

@@ -8,6 +8,12 @@
 
 # ADHD Play Therapy · Level 4 — Advanced
 
+## Identify which details an implementation would need
+
+A reproducible case-based system would require a case representation, a documented similarity rule and a policy for selecting candidates from the retrieved set. The public design outlines these roles without supplying the full rules or an evaluation dataset.
+
+Separate retrieval relevance from game response and measured health outcomes. A scoring rule for one stage cannot establish performance at the other stages.
+
 Check how feature scales and missing information could affect the order of retrieved cases.
 
 <div align="center">

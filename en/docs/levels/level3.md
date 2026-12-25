@@ -8,6 +8,12 @@
 
 # ADHD Play Therapy · Level 3 — Practitioner
 
+## Read the diagram before interpreting examples
+
+Start with the research question, then follow the system diagram through case collection, retrieval and recommendation. The examples illustrate how the design could be used.
+
+Record which fields and rules are stated and which are unspecified. No public participant records, executable recommender or reported outcome measurements are available in this material, so the diagrams alone cannot reproduce an evaluation.
+
 Follow one example from the case features to the retrieved cases and proposed activity in the paper.
 
 <div align="center">

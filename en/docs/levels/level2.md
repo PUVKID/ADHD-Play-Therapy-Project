@@ -8,6 +8,17 @@
 
 # ADHD Play Therapy · Level 2 — Explorer
 
+## Follow the design flow
+
+| Stage | Role in the proposal |
+| --- | --- |
+| Case and candidate description | The system diagram includes personal characteristics, assessment information and game metadata. |
+| Similarity and retrieval | Compare the case with previously stored examples. |
+| Recommendation | Use relevant retrieved examples to suggest game candidates. |
+| Evaluation | Evaluate the recommendation and response separately from the retrieval decision. |
+
+Read these stages as a proposed architecture. The public material does not provide a runnable implementation or a measured evaluation dataset.
+
 **A case description acts as the query.**
 
 Similar cases provide a basis for selecting relevant content.
