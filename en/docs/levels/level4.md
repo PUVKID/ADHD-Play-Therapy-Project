@@ -15,3 +15,7 @@ Check how feature scales and missing information could affect the order of retri
 [Full project guide](../../README.md) · [Korean level 4](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)
 
 </div>
+
+## Materials at this reading level
+
+- [Final paper · Case-based game recommendation](../revisions/final-paper.md#user-content-reading-level-4)

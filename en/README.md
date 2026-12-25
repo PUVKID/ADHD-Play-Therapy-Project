@@ -63,7 +63,7 @@ It does not include quantitative results tables or participant and statistical t
 - It describes a CBR structure that retrieves and reuses cases containing adolescents' characteristics and responses to games.
 - Personalized recommendations aim to improve cognitive abilities; clinical validation remains future work.
 
-**Materials:** [Final paper (Korean source)](../docs/versions/final-paper.md) · [Complete history (Korean source)](../docs/VERSIONS.md)
+**Materials:** [Final paper](docs/revisions/final-paper.md) · [한국어](../docs/versions/final-paper.md) · [Complete history (Korean source)](../docs/VERSIONS.md)
 
 <a name="preview"></a>
 
@@ -100,7 +100,7 @@ It does not include quantitative results tables or participant and statistical t
 
 | Revision or stage | Main content | Materials and comparison with the previous version |
 | :--- | :--- | :--- |
-| <a id="layout18-table-4-row-1"></a> [Final paper (Korean source)](../docs/versions/final-paper.md) | A design study that stores adolescents' characteristics and game responses as cases, then uses similar cases to recommend digital play therapy games. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison (Korean source)](../docs/VERSIONS.md) |
+| <a id="layout18-table-4-row-1"></a> [Final paper](docs/revisions/final-paper.md) · [한국어](../docs/versions/final-paper.md) | A design study that stores adolescents' characteristics and game responses as cases, then uses similar cases to recommend digital play therapy games. | [Folder](../%EB%85%BC%EB%AC%B8)<br>[Full comparison (Korean source)](../docs/VERSIONS.md) |
 
 <a id="-프로젝트-소개"></a>
 
@@ -203,7 +203,7 @@ This is a recommendation-system design study; validating treatment effects throu
 
 | Material | Folder | Description and comparison or structure |
 | :---: | :--- | :--- |
-| **Final paper** | [Material folder](../%EB%85%BC%EB%AC%B8) | [Content (Korean source)](../docs/versions/final-paper.md)<br>[Comparison and structure (Korean source)](../docs/VERSIONS.md) |
+| **Final paper** | [Material folder](../%EB%85%BC%EB%AC%B8) | [Content](docs/revisions/final-paper.md) · [한국어](../docs/versions/final-paper.md)<br>[Comparison and structure (Korean source)](../docs/VERSIONS.md) |
 
 <a id="-현재-첨부-문서"></a>
 
@@ -266,7 +266,7 @@ The paper's objectives should not be interpreted as measured treatment effects.
 | **Checking the paper year** | The conference year stated in the paper is 2024.<br>It is distinct from the year used to archive files on the computer. |
 | **Citing effect measurements** | This is a design proposal and provides no quantitative pre/post-treatment experiment results. |
 
-[Files, key definitions, and reading order (Korean source)](../docs/versions/final-paper.md) · [Full comparison for this stage (Korean source)](../docs/VERSIONS.md)
+[Files, key definitions, and reading order](docs/revisions/final-paper.md) · [한국어](../docs/versions/final-paper.md) · [Full comparison for this stage (Korean source)](../docs/VERSIONS.md)
 
 [Changes to the revision guides (Korean source)](../docs/changes/2026-11-03-%EC%B0%A8%EC%88%98%EB%B3%84%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%95%88%EB%82%B4.md)
 

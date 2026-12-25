@@ -31,11 +31,11 @@
 
 | 차수 | 자료 폴더 | 상세 설명 | 직전 비교 |
 | :---: | :---: | :---: | :---: |
-| **최종 원고** | [폴더](../%EB%85%BC%EB%AC%B8) | [설명](versions/final-paper.md) | [전체 비교](VERSIONS.md) |
+| **최종 원고** | [폴더](../%EB%85%BC%EB%AC%B8) | [설명](versions/final-paper.md) · [English](../en/docs/revisions/final-paper.md) | [전체 비교](VERSIONS.md) |
 
 | 차수·단계 | 주요 내용 | 자료 | 직전 비교 |
 | :---: | :--- | :---: | :---: |
-| <a id="layout18-table-1-row-1"></a> [최종 원고](versions/final-paper.md) | 청소년의 특성과 게임 반응을 사례로 보관하고, 비슷한 사례를 이용해 디지털 놀이치료 게임을 추천하는 설계 연구입니다. | [폴더](../%EB%85%BC%EB%AC%B8) | [전체 비교](VERSIONS.md) |
+| <a id="layout18-table-1-row-1"></a> [최종 원고](versions/final-paper.md) · [English](../en/docs/revisions/final-paper.md) | 청소년의 특성과 게임 반응을 사례로 보관하고, 비슷한 사례를 이용해 디지털 놀이치료 게임을 추천하는 설계 연구입니다. | [폴더](../%EB%85%BC%EB%AC%B8) | [전체 비교](VERSIONS.md) |
 
 <a id="-자료-이용"></a>
 

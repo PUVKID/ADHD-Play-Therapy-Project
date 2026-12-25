@@ -24,6 +24,8 @@
 
 ## LEVEL 1 - Beginner
 
+[English · same level](../../en/docs/revisions/final-paper.md#user-content-reading-level-1)
+
 <!-- semantic-revision17:level-1:start -->
 
 <a id="semantic-cases-level-1"></a>
@@ -53,7 +55,7 @@
 
 ### LEVEL 1 · 추천 후 평가와 아직 제시되지 않은 성과
 
-좋아지도록 돕겠다는 목표와 실제 좋아졌다는 결과는 다릅니다.**이 자료의 결과물은 추천 구조와 평가 절차의 제안**입니다.게임 추천을 보았다는 사실만으로 치료 효과가 있다고 판단하지 않습니다.
+좋아지도록 돕겠다는 목표와 실제 좋아졌다는 결과는 다릅니다.**이 자료의 결과물은 추천 구조와 평가 절차의 제안**입니다. 게임 추천을 보았다는 사실만으로 치료 효과가 있다고 판단하지 않습니다.
 
 | 조건·자료 | 의미와 확인 방법 |
 | :--- | :--- |
@@ -116,7 +118,7 @@
 
 사례 수집, 유사성 평가, 사례 검색, 추천 적용, 결과 평가를 연결합니다.
 
-PDF 뷰어로 전체 원고를 열고 서론, 시스템 그림, 결론 순으로 읽으면 됩니다. 프로그램 설치나 게임 실행을 요구하는 자료가 아닙니다. 그림에서 사람 정보와 게임 정보를 각각 찾아 연결을 따라가 보세요.
+[DBpia의 학술대회 논문 기록](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12025366)에서 원문 열람 옵션을 확인하고 서론, 시스템 그림, 결론 순으로 읽으면 됩니다. 프로그램 설치나 게임 실행을 요구하는 자료가 아닙니다. 그림에서 사람 정보와 게임 정보를 각각 찾아 연결을 따라가 보세요.
 
 ### LEVEL 1 · 결과를 확인하는 방법
 
@@ -147,6 +149,8 @@ PDF 뷰어로 전체 원고를 열고 서론, 시스템 그림, 결론 순으로
 
 ## LEVEL 2 - Explorer
 
+[English · same level](../../en/docs/revisions/final-paper.md#user-content-reading-level-2)
+
 <!-- semantic-revision17:level-2:start -->
 
 <a id="semantic-cases-level-2"></a>
@@ -163,7 +167,7 @@ PDF 뷰어로 전체 원고를 열고 서론, 시스템 그림, 결론 순으로
 
 개인 특성과 검사 정보는 어떤 후보를 만들지, 게임 메타데이터와 과거 반응은 어떤 사례가 닮았는지를 살피는 쪽에 연결됩니다.
 
-CBR은 이 관계를 재사용하는 설계입니다. 추천 뒤 평가가 새 사례로 돌아가는 흐름까지 함께 봐야합니다.
+CBR은 이 관계를 재사용하는 설계입니다. 추천 뒤 평가가 새 사례로 돌아가는 흐름까지 함께 봐야 합니다.
 
 | 조건·자료 | 의미와 확인 방법 |
 | :--- | :--- |
@@ -176,7 +180,7 @@ CBR은 이 관계를 재사용하는 설계입니다. 추천 뒤 평가가 새 �
 
 ### LEVEL 2 · 추천 후 평가와 아직 제시되지 않은 성과
 
-추천을 적용한 뒤 반응을 수집하면 다음 사례를 더 풍부하게 만들 수 있다는 구상입니다.그러나 원고는 그 순환이 실제로 얼마나 효과적인지 보여 주는 표본·수치·검정을 제시하지 않습니다.설계의 연결과 효과 입증을 나누어 읽습니다.
+추천을 적용한 뒤 반응을 수집하면 다음 사례를 더 풍부하게 만들 수 있다는 구상입니다. 그러나 원고는 그 순환이 실제로 얼마나 효과적인지 보여 주는 표본·수치·검정을 제시하지 않습니다. 설계의 연결과 효과 입증을 나누어 읽습니다.
 
 | 조건·자료 | 의미와 확인 방법 |
 | :--- | :--- |
@@ -263,6 +267,8 @@ CBR은 이 관계를 재사용하는 설계입니다. 추천 뒤 평가가 새 �
 <a id="reading-level-3"></a>
 
 ## LEVEL 3 - Practitioner
+
+[English · same level](../../en/docs/revisions/final-paper.md#user-content-reading-level-3)
 
 <!-- semantic-revision17:level-3:start -->
 
@@ -381,6 +387,8 @@ CBR은 이 관계를 재사용하는 설계입니다. 추천 뒤 평가가 새 �
 
 ## LEVEL 4 - Advanced
 
+[English · same level](../../en/docs/revisions/final-paper.md#user-content-reading-level-4)
+
 <!-- semantic-revision17:level-4:start -->
 
 <a id="semantic-cases-level-4"></a>
@@ -495,6 +503,8 @@ MMSE와 게임 정보의 연결은 입력 구조를 설명하지만 특징 가�
 <a id="reading-level-5"></a>
 
 ## LEVEL 5 - Expert
+
+[English · same level](../../en/docs/revisions/final-paper.md#user-content-reading-level-5)
 
 <!-- semantic-revision17:level-5:start -->
 

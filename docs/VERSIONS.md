@@ -27,7 +27,7 @@
 
 | 자료 | 목적과 내용 | 근거 |
 | :---: | :--- | :---: |
-| **[최종 원고](versions/final-paper.md)** | CBR 기반 디지털 놀이치료 추천의 설계 원고입니다. | [게재 논문 읽기](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12025366) |
+| **[최종 원고](versions/final-paper.md) · [English](../en/docs/revisions/final-paper.md)** | CBR 기반 디지털 놀이치료 추천의 설계 원고입니다. | [게재 논문 읽기](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12025366) |
 
 연구 원고를 수록했습니다. 실행 코드와 재현 데이터는 포함하지 않습니다.
 
@@ -37,6 +37,6 @@
 
 | 자료와 안내 | 자료의 성격 | 구체적인 차이와 연결 |
 | :---: | :--- | :--- |
-| **[최종 원고](versions/final-paper.md)** | 원고만 공개 | 이 저장소는 최종 원고 한 편을 공개합니다.<br>연구 방법과 처리 흐름을 원고에 정리했습니다. |
+| **[최종 원고](versions/final-paper.md) · [English](../en/docs/revisions/final-paper.md)** | 원고만 공개 | 이 저장소는 최종 원고 한 편을 공개합니다.<br>연구 방법과 처리 흐름을 원고에 정리했습니다. |
 
 연구 내용별로 원고의 해당 본문을 연결했습니다.

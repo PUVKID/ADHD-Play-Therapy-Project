@@ -63,7 +63,7 @@ CBR 기반 디지털 놀이치료 추천의 설계 원고입니다.
 - 청소년 특성·게임 반응 사례를 검색·재사용하는 CBR 구성을 설명합니다.
 - 개인화 추천을 통한 인지 능력 향상을 목표로 하며, 임상 효과 검증은 후속 과제입니다.
 
-**자료별 안내:** [최종 원고](docs/versions/final-paper.md) · [전체 기록](docs/VERSIONS.md)
+**자료별 안내:** [최종 원고](docs/versions/final-paper.md) · [English](en/docs/revisions/final-paper.md) · [전체 기록](docs/VERSIONS.md)
 
 <a name="preview"></a>
 
@@ -100,7 +100,7 @@ CBR 기반 디지털 놀이치료 추천의 설계 원고입니다.
 
 | 차수·단계 | 주요 내용 | 자료 · 직전 비교 |
 | :---: | :--- | :---: |
-| <a id="layout18-table-4-row-1"></a> [최종 원고](docs/versions/final-paper.md) | 청소년의 특성과 게임 반응을 사례로 보관하고, 비슷한 사례를 이용해 디지털 놀이치료 게임을 추천하는 설계 연구입니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/VERSIONS.md) |
+| <a id="layout18-table-4-row-1"></a> [최종 원고](docs/versions/final-paper.md) · [English](en/docs/revisions/final-paper.md) | 청소년의 특성과 게임 반응을 사례로 보관하고, 비슷한 사례를 이용해 디지털 놀이치료 게임을 추천하는 설계 연구입니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/VERSIONS.md) |
 
 <a id="-프로젝트-소개"></a>
 
@@ -201,7 +201,7 @@ CBR 기반 개인화를 통해 인지 능력 향상을 돕는 것을 목표로 �
 
 | 자료 | 자료 폴더 | 설명 · 비교·구성 |
 | :---: | :---: | :---: |
-| **최종 원고** | [자료 폴더](%EB%85%BC%EB%AC%B8) | [내용](docs/versions/final-paper.md)<br>[비교·구성](docs/VERSIONS.md) |
+| **최종 원고** | [자료 폴더](%EB%85%BC%EB%AC%B8) | [내용](docs/versions/final-paper.md) · [English](en/docs/revisions/final-paper.md)<br>[비교·구성](docs/VERSIONS.md) |
 
 <a id="-현재-첨부-문서"></a>
 
@@ -260,7 +260,7 @@ CBR 기반 개인화를 통해 인지 능력 향상을 돕는 것을 목표로 �
 | **논문 연도를 확인할 때** | 원고의 학술 대회 표기는 2024년입니다.<br>컴퓨터의 보관 연도와 구분합니다. |
 | **효과 수치를 인용할 때** | 이 원고는 설계 제안이며 치료 전후의 정량 실험 결과를 제공하지 않습니다. |
 
-[파일 구성·핵심 정의·사용 순서](docs/versions/final-paper.md) · [이 단계 전체 비교](docs/VERSIONS.md)
+[파일 구성·핵심 정의·사용 순서](docs/versions/final-paper.md) · [English](en/docs/revisions/final-paper.md) · [이 단계 전체 비교](docs/VERSIONS.md)
 
 [차수별 안내 변경](docs/changes/2026-11-03-%EC%B0%A8%EC%88%98%EB%B3%84%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%95%88%EB%82%B4.md)
 
