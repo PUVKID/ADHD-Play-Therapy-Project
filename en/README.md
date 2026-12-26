@@ -106,7 +106,7 @@ It does not include quantitative results tables or participant and statistical t
 
 ## Research method
 
-Authors: **곽윤석 · 김도연 · 박정수 · 안진호** (names as credited in the paper)
+The [DBpia conference record](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12025366) lists the authors as <strong lang="ko">곽윤석 · 김도연 · 박정수 · 안진호</strong> in its original Korean spelling and order.
 
 Proceedings of the 2024 Fall Conference of the Korean Institute of Information Technology, printed pages 1727–1729.
 
