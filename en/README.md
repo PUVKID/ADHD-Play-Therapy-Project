@@ -58,7 +58,7 @@ Digital Play Therapy Algorithm for ADHD Adolescent Patients
 
 This paper presents the design of a CBR-based digital play therapy recommender.
 
-It does not include quantitative results tables or participant and statistical test results that establish clinical effectiveness.
+The paper reports no quantitative recommendation results. It provides no participant counts, control-group comparison, or statistical test results for assessing clinical effectiveness.
 
 - It describes a CBR structure that retrieves and reuses cases containing adolescents' characteristics and responses to games.
 - Personalized recommendations aim to improve cognitive abilities; clinical validation remains future work.
@@ -136,7 +136,7 @@ E --> F[Design response and outcome evaluation]
 ├── README.md
 ├── CHANGELOG.md
 └── 논문/
-    └── 최종_논문.pdf
+    └── README.md
 ```
 
 - [Conference paper record on DBpia](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12025366)
@@ -156,9 +156,7 @@ The paper does not provide a specific similarity formula or an executable recomm
 
 ## Reading the paper
 
-1.
-
-Open the final paper linked above.
+1. Open the published paper record on DBpia above.
 2. Start with the research question and method in the introduction.
 3. Review the algorithm diagram and the limitations and future work in the conclusion. This paper has no quantitative results table.
 
