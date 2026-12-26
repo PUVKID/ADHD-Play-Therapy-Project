@@ -67,7 +67,7 @@ It does not include quantitative results tables or participant and statistical t
 
 <a name="preview"></a>
 
-[Read the published paper](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12025366)
+[Conference paper record on DBpia](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12025366)
 
 <a name="input-processing-output"></a>
 
@@ -88,9 +88,9 @@ It does not include quantitative results tables or participant and statistical t
 
 ## Paper and current materials
 
-| Material | Original source |
+| Material | Publication page |
 | :--- | :--- |
-| **Final paper · ADHD play therapy** | [Read the published paper](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12025366) |
+| **Conference paper · ADHD play therapy** | [Conference paper record on DBpia](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12025366) |
 
 [Material descriptions (Korean source)](../docs/PAPERS.md) · [Code revisions and change history (Korean source)](../docs/REVISION_INDEX.md)
 
@@ -139,7 +139,7 @@ E --> F[Design response and outcome evaluation]
     └── 최종_논문.pdf
 ```
 
-- [Read the published paper](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12025366)
+- [Conference paper record on DBpia](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12025366)
 
 <a id="-사례-기반-추천의-구성"></a>
 
