@@ -52,7 +52,7 @@ Digital Play Therapy Algorithm for ADHD Adolescent Patients
 
 </details>
 
-<a id="-연구-핵심"></a>
+<div id="-연구-핵심"></div>
 
 ## 연구 요약
 
@@ -69,9 +69,9 @@ CBR 기반 디지털 놀이치료 추천의 설계 원고입니다.
 
 [DBpia 학술대회 논문 정보](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12025366)
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
-<a id="-입력처리출력"></a>
+<div id="-입력처리출력"></div>
 
 ## 입력·처리·출력
 
@@ -84,7 +84,7 @@ CBR 기반 디지털 놀이치료 추천의 설계 원고입니다.
 
 ---
 
-<a id="-논문과-최신-자료"></a>
+<div id="-논문과-최신-자료"></div>
 
 ## 논문과 최신 자료
 
@@ -94,7 +94,7 @@ CBR 기반 디지털 놀이치료 추천의 설계 원고입니다.
 
 [자료별 설명](docs/PAPERS.md) · [코드 차수와 변경 이력](docs/REVISION_INDEX.md)
 
-<a id="️-차수별-프로젝트-안내"></a>
+<div id="️-차수별-프로젝트-안내"></div>
 
 ## 전체 차수
 
@@ -102,7 +102,7 @@ CBR 기반 디지털 놀이치료 추천의 설계 원고입니다.
 | :---: | :--- | :---: |
 | <a id="layout18-table-4-row-1"></a> [최종 원고](docs/versions/final-paper.md) · [English](en/docs/revisions/final-paper.md) | 청소년의 특성과 게임 반응을 사례로 보관하고, 비슷한 사례를 이용해 디지털 놀이치료 게임을 추천하는 설계 연구입니다. | [폴더](%EB%85%BC%EB%AC%B8)<br>[전체 비교](docs/VERSIONS.md) |
 
-<a id="-프로젝트-소개"></a>
+<div id="-프로젝트-소개"></div>
 
 ## 연구 방법
 
@@ -126,8 +126,8 @@ C --> E[개인별 게임 추천]
 E --> F[반응과 성과 평가 설계]
 ```
 
-<a name="structure"></a>
-<a id="-저장소-구성"></a>
+<div id="structure"></div>
+<div id="-저장소-구성"></div>
 
 ## 저장소 구성
 
@@ -141,7 +141,7 @@ E --> F[반응과 성과 평가 설계]
 
 - [DBpia 학술대회 논문 정보](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12025366)
 
-<a id="-사례-기반-추천의-구성"></a>
+<div id="-사례-기반-추천의-구성"></div>
 
 ## 사례 기반 추천의 구성
 
@@ -151,8 +151,8 @@ E --> F[반응과 성과 평가 설계]
 
 구체적인 유사도 수식이나 실행 가능한 추천 구현은 이 원고에 제시되지 않습니다.
 
-<a name="quick-start"></a>
-<a id="-원고-읽기"></a>
+<div id="quick-start"></div>
+<div id="-원고-읽기"></div>
 
 ## 원고 읽기
 
@@ -164,8 +164,8 @@ E --> F[반응과 성과 평가 설계]
 
 CBR 기반 디지털 놀이치료 콘텐츠 추천의 설계와 처리 흐름을 담은 연구 논문을 수록했습니다.
 
-<a name="data"></a>
-<a id="-자료-구성과-결과-해석"></a>
+<div id="data"></div>
+<div id="-자료-구성과-결과-해석"></div>
 
 ## 자료 구성과 결과 해석
 
@@ -185,7 +185,7 @@ CBR 기반 디지털 놀이치료 콘텐츠 추천의 설계와 처리 흐름을
 
 CBR 기반 개인화를 통해 인지 능력 향상을 돕는 것을 목표로 합니다. 이 연구는 추천 구조의 설계 단계이며, 임상 참여자·대조군의 전후 평가와 통계 검정을 통한 치료 효과 검증은 후속 과제입니다.
 
-<a id="-문제-해결"></a>
+<div id="-문제-해결"></div>
 
 ## 문제 해결
 
@@ -195,7 +195,7 @@ CBR 기반 개인화를 통해 인지 능력 향상을 돕는 것을 목표로 �
 | **치료 효과 수치를 찾고 있습니다.** | 원고는 추천 알고리즘 제안을 다루며 임상 효과 수치를 제공하지 않습니다. |
 | **2025 폴더와 논문 연도가 다릅니다.** | 원고 머리말의 학술 대회 연도는 2024년입니다.<br>보관 폴더 연도와 구분합니다. |
 
-<a id="️-자료-폴더와-차수별-변화"></a>
+<div id="️-자료-폴더와-차수별-변화"></div>
 
 ## 자료 폴더와 차수별 변화
 
@@ -203,7 +203,7 @@ CBR 기반 개인화를 통해 인지 능력 향상을 돕는 것을 목표로 �
 | :---: | :---: | :---: |
 | **최종 원고** | [자료 폴더](%EB%85%BC%EB%AC%B8) | [내용](docs/versions/final-paper.md) · [English](en/docs/revisions/final-paper.md)<br>[비교·구성](docs/VERSIONS.md) |
 
-<a id="-현재-첨부-문서"></a>
+<div id="-현재-첨부-문서"></div>
 
 ## 최신 문서와 변경 이력
 
@@ -219,7 +219,7 @@ CBR 기반 개인화를 통해 인지 능력 향상을 돕는 것을 목표로 �
 
 <a name="research-details"></a>
 
-<a id="-연구구현의-세부-흐름"></a>
+<div id="-연구구현의-세부-흐름"></div>
 
 ## 차수별 방법과 조건
 

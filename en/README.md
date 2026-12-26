@@ -69,7 +69,7 @@ It does not include quantitative results tables or participant and statistical t
 
 [Conference paper record on DBpia](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12025366)
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
 <a id="-입력처리출력"></a>
 
@@ -126,7 +126,7 @@ C --> E[Personalized game recommendations]
 E --> F[Design response and outcome evaluation]
 ```
 
-<a name="structure"></a>
+<div id="structure"></div>
 <a id="-저장소-구성"></a>
 
 ## Repository structure
@@ -151,7 +151,7 @@ The system diagram connects MMSE test results, game candidate generation, the CB
 
 The paper does not provide a specific similarity formula or an executable recommender implementation.
 
-<a name="quick-start"></a>
+<div id="quick-start"></div>
 <a id="-원고-읽기"></a>
 
 ## Reading the paper
@@ -164,7 +164,7 @@ Open the final paper linked above.
 
 The research paper describes the design and processing flow of a CBR-based recommender for digital play therapy content.
 
-<a name="data"></a>
+<div id="data"></div>
 <a id="-자료-구성과-결과-해석"></a>
 
 ## Materials and interpretation
