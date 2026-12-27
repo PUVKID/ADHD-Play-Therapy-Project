@@ -26,7 +26,7 @@
 
 ## 레벨 1 · 입문
 
-[English · same level](../../en/docs/revisions/final-paper.md#user-content-reading-level-1)
+[같은 수준 영어로 읽기](../../en/docs/revisions/final-paper.md#user-content-reading-level-1)
 
 <!-- semantic-revision17:level-1:start -->
 
@@ -153,7 +153,7 @@
 
 ## 레벨 2 · 초급
 
-[English · same level](../../en/docs/revisions/final-paper.md#user-content-reading-level-2)
+[같은 수준 영어로 읽기](../../en/docs/revisions/final-paper.md#user-content-reading-level-2)
 
 <!-- semantic-revision17:level-2:start -->
 
@@ -274,7 +274,7 @@ CBR은 이 관계를 재사용하는 설계입니다. 추천 뒤 평가가 새 �
 
 ## 레벨 3 · 중급
 
-[English · same level](../../en/docs/revisions/final-paper.md#user-content-reading-level-3)
+[같은 수준 영어로 읽기](../../en/docs/revisions/final-paper.md#user-content-reading-level-3)
 
 <!-- semantic-revision17:level-3:start -->
 
@@ -395,7 +395,7 @@ CBR은 이 관계를 재사용하는 설계입니다. 추천 뒤 평가가 새 �
 
 ## 레벨 4 · 고급
 
-[English · same level](../../en/docs/revisions/final-paper.md#user-content-reading-level-4)
+[같은 수준 영어로 읽기](../../en/docs/revisions/final-paper.md#user-content-reading-level-4)
 
 <!-- semantic-revision17:level-4:start -->
 
@@ -514,7 +514,7 @@ MMSE와 게임 정보의 연결은 입력 구조를 설명하지만 특징 가�
 
 ## 레벨 5 · 전문가
 
-[English · same level](../../en/docs/revisions/final-paper.md#user-content-reading-level-5)
+[같은 수준 영어로 읽기](../../en/docs/revisions/final-paper.md#user-content-reading-level-5)
 
 <!-- semantic-revision17:level-5:start -->
 
