@@ -117,7 +117,7 @@ Proceedings of the 2024 Fall Conference of the Korean Institute of Information T
 | **Recommendation flow** | Game candidates and metadata are combined to select games for each individual. |
 | **Evaluation design** | A procedure is proposed for evaluating changes in cognitive ability after recommendations. |
 
-![Flow diagram · Personal characteristics and test information → Build game candidates → CBR similar-case retrieval → Game metadata and past cases → Personalized game recommendations → Design response and outcome evaluation](../docs/images/portfolio-flow/6b74dac8c6adef9f.png)
+![Flow diagram elements: Personal characteristics and test information, Build game candidates, CBR similar-case retrieval, Game metadata and past cases, Personalized game recommendations, Design response and outcome evaluation](../docs/images/portfolio-flow/6b74dac8c6adef9f.png)
 
 <details>
 <summary>Mermaid source</summary>
