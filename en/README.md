@@ -92,7 +92,7 @@ The paper reports no quantitative recommendation results. It provides no partici
 | :--- | :--- |
 | **Conference paper · ADHD play therapy** | [Conference paper record on DBpia](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12025366) |
 
-[Material descriptions (Korean source)](../docs/PAPERS.md) · [Code revisions and change history (Korean source)](../docs/REVISION_INDEX.md)
+[Material descriptions (Korean source)](../docs/PAPERS.md) · [Code revisions and change history (Korean source)](../docs/REVISION_INDEX.md) · [English revision index](docs/REVISION_INDEX.md)
 
 <a id="️-차수별-프로젝트-안내"></a>
 

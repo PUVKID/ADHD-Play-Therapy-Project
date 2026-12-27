@@ -92,7 +92,7 @@ CBR 기반 디지털 놀이치료 추천의 설계 원고입니다.
 | :--- | :---: |
 | **학술대회 논문 · ADHD 놀이치료** | [DBpia 학술대회 논문 정보](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12025366) |
 
-[자료별 설명](docs/PAPERS.md) · [코드 차수와 변경 이력](docs/REVISION_INDEX.md)
+[자료별 설명](docs/PAPERS.md) · [코드 차수와 변경 이력](docs/REVISION_INDEX.md) · [English revision index](en/docs/REVISION_INDEX.md)
 
 <div id="️-차수별-프로젝트-안내"></div>
 
